@@ -1,3 +1,4 @@
+https://roadmap.sh/projects/server-stats
 #!/bin/bash
 
 RED='\033[0;31m'
